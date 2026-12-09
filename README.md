@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/Heer972005/leetcode_final/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Heer972005/leetcode_final/tree/master/0055-jump-game) |
 | [0410-split-array-largest-sum](https://github.com/Heer972005/leetcode_final/tree/master/0410-split-array-largest-sum) |
+| [1143-longest-common-subsequence](https://github.com/Heer972005/leetcode_final/tree/master/1143-longest-common-subsequence) |
 | [2439-minimize-maximum-of-array](https://github.com/Heer972005/leetcode_final/tree/master/2439-minimize-maximum-of-array) |
 ## Hash Table
 |  |
@@ -213,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/Heer972005/leetcode_final/tree/master/0179-largest-number) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Heer972005/leetcode_final/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0504-base-7](https://github.com/Heer972005/leetcode_final/tree/master/0504-base-7) |
+| [1143-longest-common-subsequence](https://github.com/Heer972005/leetcode_final/tree/master/1143-longest-common-subsequence) |
 | [1400-construct-k-palindrome-strings](https://github.com/Heer972005/leetcode_final/tree/master/1400-construct-k-palindrome-strings) |
 | [1763-longest-nice-substring](https://github.com/Heer972005/leetcode_final/tree/master/1763-longest-nice-substring) |
 | [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/Heer972005/leetcode_final/tree/master/2116-check-if-a-parentheses-string-can-be-valid) |
@@ -368,4 +370,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Heer972005/leetcode_final/tree/master/0204-count-primes) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/Heer972005/leetcode_final/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
